@@ -38,7 +38,10 @@ export default function ProcessScroll({ steps, intro }: { steps: Step[]; intro: 
     return () => mm.revert();
   }, []);
 
+  // GSAP wraps a pinned element in its own "pin-spacer" div. The outer <div> keeps that
+  // spacer inside a node React owns, so React can remove the section when the page changes.
   return (
+    <div>
     <section ref={section} className="grain overflow-hidden bg-navy text-white">
       <div className="flex min-h-screen flex-col justify-center py-20 lg:py-0">
         <div ref={track} className="flex flex-col gap-12 px-5 lg:w-max lg:flex-row lg:items-stretch lg:gap-0 lg:px-0">
@@ -65,5 +68,6 @@ export default function ProcessScroll({ steps, intro }: { steps: Step[]; intro: 
         </div>
       </div>
     </section>
+    </div>
   );
 }
