@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     template: `%s | ${site.name}`,
   },
   description:
-    "Wrendford Technologies LLP delivers custom software, web development, digital marketing and result-driven SEO for growing businesses. Based in Mohali, Punjab.",
+    "Wrenfor Technologies LLP delivers custom software, web development, digital marketing and result-driven SEO for growing businesses. Based in Mohali, Punjab.",
   keywords: [
     "IT company Mohali",
     "software development Mohali",

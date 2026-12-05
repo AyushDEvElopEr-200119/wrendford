@@ -52,7 +52,7 @@ export default function Home() {
               We build the tech and the traffic your business runs on.
             </h1>
             <p className="mt-6 max-w-md text-[15px] leading-relaxed text-muted">
-              Wrendford is a small team of engineers and marketers. We write custom software, run digital campaigns
+              Wrenfor is a small team of engineers and marketers. We write custom software, run digital campaigns
               and get you found on Google — and we stay on after launch.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-6">
@@ -97,7 +97,7 @@ export default function Home() {
           <Eyebrow>About us</Eyebrow>
           <p data-words className="mt-8 max-w-5xl text-3xl font-medium leading-[1.2] tracking-[-0.025em] text-navy sm:text-4xl lg:text-[3.1rem]">
             Most businesses don&apos;t need more technology. They need the right piece, built properly, by people who
-            explain what they&apos;re doing. That&apos;s the job we took on when we started Wrendford.
+            explain what they&apos;re doing. That&apos;s the job we took on when we started Wrenfor.
           </p>
 
           <div className="mt-20 grid gap-10 lg:grid-cols-12 lg:gap-8">

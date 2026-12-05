@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!group) return {};
   return {
     title: group.title,
-    description: `${group.summary} ${group.items.map((i) => i.title).join(", ")} — Wrendford Technologies LLP, Mohali.`,
+    description: `${group.summary} ${group.items.map((i) => i.title).join(", ")} — Wrenfor Technologies LLP, Mohali.`,
   };
 }
 
@@ -84,7 +84,7 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
         <Container className="glass-blue grid items-center gap-8 rounded-3xl p-2 lg:grid-cols-2">
           <Photo photo={photos.team} className="aspect-[16/11] !shadow-none" sizes="(min-width: 1024px) 45vw, 100vw" />
           <div className="p-6 sm:p-8">
-            <Eyebrow>Why Wrendford</Eyebrow>
+            <Eyebrow>Why Wrenfor</Eyebrow>
             <h2 className="mt-3 text-3xl font-bold tracking-tight text-navy">What you get with us</h2>
             <ul className="mt-6 space-y-3.5">
               {detail.benefits.map((b) => (

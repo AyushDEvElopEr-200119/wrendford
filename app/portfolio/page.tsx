@@ -7,7 +7,7 @@ import { projects } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Portfolio",
-  description: "Selected software, web, digital marketing and SEO projects delivered by Wrendford Technologies LLP.",
+  description: "Selected software, web, digital marketing and SEO projects delivered by Wrenfor Technologies LLP.",
 };
 
 const isPlaceholder = (s?: string) => !s || s.startsWith("[");

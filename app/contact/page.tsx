@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Contact Wrendford Technologies LLP in Mohali, Punjab. Call +91-9877959299 or send us a message for a free consultation.",
+    "Contact Wrenfor Technologies LLP in Mohali, Punjab. Call +91-9877959299 or send us a message for a free consultation.",
 };
 
 export default function ContactPage() {
@@ -56,7 +56,7 @@ export default function ContactPage() {
         <Container>
           <div data-clip className="overflow-hidden rounded-2xl bg-surface-2">
             <iframe
-              title="Wrendford Technologies office location"
+              title="Wrenfor Technologies office location"
               src={`https://www.google.com/maps?q=${encodeURIComponent(site.mapQuery)}&output=embed`}
               className="h-[440px] w-full grayscale-[0.85] contrast-[1.05] transition duration-700 hover:grayscale-0"
               loading="lazy"

@@ -12,9 +12,9 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-5 lg:px-8">
         <div className="grid gap-12 border-t border-white/10 py-16 sm:grid-cols-2 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <Link href="/" className="flex items-center gap-2.5" aria-label="Wrendford Technologies home">
+            <Link href="/" className="flex items-center gap-2.5" aria-label="Wrenfor Technologies home">
               <LogoMark className="h-8 w-11" />
-              <span className="text-xl font-semibold tracking-tight">Wrendford</span>
+              <span className="text-xl font-semibold tracking-tight">Wrenfor</span>
             </Link>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-white/55">
               Software, digital marketing and SEO for growing businesses. Mohali, Punjab.
@@ -62,7 +62,7 @@ export default function Footer() {
 
         <div aria-hidden="true" className="select-none overflow-hidden">
           <p data-reveal className="translate-y-[0.18em] text-center text-[18vw] font-semibold leading-[0.8] tracking-[-0.06em] text-white/[0.06] xl:text-[13.5rem]">
-            Wrendford
+            Wrenfor
           </p>
         </div>
 

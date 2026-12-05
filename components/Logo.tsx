@@ -22,10 +22,10 @@ export function LogoMark({ className = "h-9 w-12" }: { className?: string }) {
 
 export default function Logo() {
   return (
-    <Link href="/" className="flex items-center gap-2.5" aria-label="Wrendford Technologies home">
+    <Link href="/" className="flex items-center gap-2.5" aria-label="Wrenfor Technologies home">
       <LogoMark />
       <span className="leading-none">
-        <span className="block text-[1.35rem] font-bold tracking-tight text-navy">Wrendford</span>
+        <span className="block text-[1.35rem] font-bold tracking-tight text-navy">Wrenfor</span>
         <span className="mt-0.5 block text-[11px] font-medium text-muted">Technologies LLP</span>
       </span>
     </Link>

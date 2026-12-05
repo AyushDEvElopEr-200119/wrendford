@@ -7,7 +7,7 @@ import { stats, testimonials } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Testimonials",
-  description: "What clients say about working with Wrendford Technologies LLP.",
+  description: "What clients say about working with Wrenfor Technologies LLP.",
 };
 
 // Entries still holding "[placeholder]" text stay hidden until the client approves real ones.

@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "FAQ",
-  description: "Answers to common questions about Wrendford Technologies' services, pricing, support and SEO timelines.",
+  description: "Answers to common questions about Wrenfor Technologies' services, pricing, support and SEO timelines.",
 };
 
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-");

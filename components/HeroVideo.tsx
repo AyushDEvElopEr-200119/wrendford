@@ -82,7 +82,7 @@ export default function VideoSurface({
         {caption > 0.01 && (
           <div className="pointer-events-none absolute inset-x-0 bottom-0" style={{ opacity: caption }}>
             <div className="mx-auto max-w-7xl px-5 pb-14 lg:px-8">
-              <p className="text-xs font-semibold uppercase tracking-[0.3em] text-accent-200">Wrendford Technologies</p>
+              <p className="text-xs font-semibold uppercase tracking-[0.3em] text-accent-200">Wrenfor Technologies</p>
               <p
                 className="mt-3 max-w-3xl text-3xl font-bold leading-tight text-white sm:text-5xl"
                 style={{ transform: `translateY(${(1 - caption) * 24}px)` }}
