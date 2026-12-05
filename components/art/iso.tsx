@@ -137,6 +137,6 @@ export function Shadow({ iso, id, x, y, w, d }: { iso: Iso; id: string; x: numbe
   return <ellipse cx={cx} cy={cy} rx={rx} ry={rx * 0.5} fill={`url(#${id}-shadow)`} />;
 }
 
-/** The Wrendford "W" as a path in a 4×3 local box */
+/** The Wrenfor "W" as a path in a 4×3 local box */
 export const W_PATH =
   "M0 0 L0.9 0 L1.25 1.75 L1.75 0.4 L2.25 0.4 L2.75 1.75 L3.1 0 L4 0 L3.05 3 L2.4 3 L2 1.9 L1.6 3 L0.95 3 Z";

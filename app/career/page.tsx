@@ -8,7 +8,7 @@ import { photos } from "@/lib/images";
 export const metadata: Metadata = {
   title: "Career",
   description:
-    "Join the team at Wrendford Technologies LLP in Mohali. Explore openings for developers, SEO specialists and business development roles.",
+    "Join the team at Wrenfor Technologies LLP in Mohali. Explore openings for developers, SEO specialists and business development roles.",
 };
 
 const perks = [

@@ -9,7 +9,7 @@ import { CountUp } from "@/components/ScrollUi";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Wrendford Technologies LLP is an IT and consultancy firm in Mohali, Punjab delivering software, digital marketing and SEO solutions.",
+    "Wrenfor Technologies LLP is an IT and consultancy firm in Mohali, Punjab delivering software, digital marketing and SEO solutions.",
 };
 
 const values = [
@@ -25,7 +25,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="About us"
         title="An IT and marketing firm that sticks around after launch."
-        text="Wrendford Technologies LLP helps businesses navigate the digital landscape — and stay ahead of the competition."
+        text="Wrenfor Technologies LLP helps businesses navigate the digital landscape — and stay ahead of the competition."
       >
         <ButtonLink href="/contact">Work with us</ButtonLink>
         <ButtonLink href="/portfolio" variant="text">See our work</ButtonLink>
@@ -37,7 +37,7 @@ export default function AboutPage() {
       <section className="py-24 lg:py-32">
         <SplitRow label="Who we are">
           <p data-words className="text-3xl font-medium leading-[1.2] tracking-[-0.025em] text-navy sm:text-4xl lg:text-[2.75rem]">
-            Wrendford Technologies LLP is an IT and consultancy firm based in Mohali, Punjab. We deliver service-based
+            Wrenfor Technologies LLP is an IT and consultancy firm based in Mohali, Punjab. We deliver service-based
             technology projects and digital marketing — software, websites, campaigns and search — from one team.
           </p>
           <div data-reveal className="mt-12 grid gap-8 border-t border-navy/15 pt-8 sm:grid-cols-3">

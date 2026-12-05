@@ -1,11 +1,11 @@
 // Central place for all company details. Update here and every page follows.
 
 export const site = {
-  name: "Wrendford Technologies LLP",
-  shortName: "Wrendford",
+  name: "Wrenfor Technologies LLP",
+  shortName: "Wrenfor",
   // TODO: confirm the real email address with the client.
-  // The brief says "Info@wrendford Technologies", which is not a valid address.
-  email: "info@wrendfordtechnologies.com",
+  // The brief says "Info@wrenfor Technologies", which is not a valid address.
+  email: "info@wrenfortechnologies.com",
   phone: "+91-9877959299",
   phoneHref: "tel:+919877959299",
   hours: "Monday – Friday: 9:00 AM – 6:00 PM",
@@ -159,7 +159,7 @@ export const faqs = [
 export const testimonials = [
   {
     quote:
-      "Wrendford Technologies transformed our online presence. Their SEO team is top-notch.",
+      "Wrenfor Technologies transformed our online presence. Their SEO team is top-notch.",
     name: "Rahul Sharma",
     role: "CEO, TechVista",
   },
